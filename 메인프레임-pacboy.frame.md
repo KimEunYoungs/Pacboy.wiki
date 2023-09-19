@@ -1,12 +1,22 @@
-- InGameFrame :star:메인메서드:star:
+## pacboy.frame
+
+<details>
+<summary> InGameFrame </summary>
 ```
 랄
 ```
-- IntroFrame
+</details>
+
+<details>
+<summary> IntroFrame </summary>
 ```
 랄
 ```
-- OutroFrame
+</details>
+
+<details>
+<summary> OutroFrame</summary>
 ```
 랄
 ```
+</details>
