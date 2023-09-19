@@ -2,9 +2,7 @@
 
 <details>
 <summary> InGameFrame </summary>
-```
-랄
-```
+
 </details>
 
 <details>
