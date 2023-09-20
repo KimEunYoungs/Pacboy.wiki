@@ -12,7 +12,7 @@
 
 <details>
 
-<summary> IntroFrame :star:메인메서드:star: </summary>
+<summary> IntroFrame </summary>
 
 ```
 접혔니
