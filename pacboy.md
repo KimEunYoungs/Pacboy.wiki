@@ -2,7 +2,7 @@
 
 <summary> mainSimulator ::star:: </summary>
 
-```
+```java
 package pacboy;
 
 import javax.swing.SwingUtilities;
