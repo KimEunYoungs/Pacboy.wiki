@@ -1,6 +1,6 @@
 <details>
 
-<summary> mainSimulator</summary>
+<summary> mainSimulator ::star:: </summary>
 
 ```
 접혔니
